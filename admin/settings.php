@@ -122,7 +122,7 @@ $galleryItems = $gallery->getAll();
                                             ?>
                                             <?php if ($currentImage): ?>
                                                 <div class="text-center">
-                                                    <img src="../<?php echo $currentImage['image_path']; ?>" 
+                                                    <img src="../assets/images/<?php echo $currentImage['image_path']; ?>"
                                                          alt="<?php echo htmlspecialchars($currentImage['title']); ?>" 
                                                          class="featured-preview selected-image">
                                                     <div class="mt-2">
@@ -173,7 +173,7 @@ $galleryItems = $gallery->getAll();
                                 <?php foreach ($galleryItems as $item): ?>
                                 <div class="col-md-3 mb-3">
                                     <div class="card h-100">
-                                        <img src="../<?php echo $item['image_path']; ?>" 
+                                        <img src="../assets/images/<?php echo $item['image_path']; ?>"
                                              class="card-img-top" 
                                              alt="<?php echo htmlspecialchars($item['title']); ?>"
                                              style="height: 150px; object-fit: cover;">
