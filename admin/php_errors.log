@@ -1,0 +1,45 @@
+[20-Apr-2026 09:25:48 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Agenda::__construct(), 0 passed in C:\xampp\htdocs\1310info\admin\agenda_process.php on line 42 and exactly 1 expected in C:\xampp\htdocs\1310info\classes\Agenda.php:5
+Stack trace:
+#0 C:\xampp\htdocs\1310info\admin\agenda_process.php(42): Agenda->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\1310info\classes\Agenda.php on line 5
+[20-Apr-2026 09:26:12 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Agenda::__construct(), 0 passed in C:\xampp\htdocs\1310info\admin\agenda_process.php on line 42 and exactly 1 expected in C:\xampp\htdocs\1310info\classes\Agenda.php:5
+Stack trace:
+#0 C:\xampp\htdocs\1310info\admin\agenda_process.php(42): Agenda->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\1310info\classes\Agenda.php on line 5
+[20-Apr-2026 09:26:25 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Agenda::__construct(), 0 passed in C:\xampp\htdocs\1310info\admin\agenda_process.php on line 42 and exactly 1 expected in C:\xampp\htdocs\1310info\classes\Agenda.php:5
+Stack trace:
+#0 C:\xampp\htdocs\1310info\admin\agenda_process.php(42): Agenda->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\1310info\classes\Agenda.php on line 5
+[20-Apr-2026 09:37:47 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Agenda::__construct(), 0 passed in C:\xampp\htdocs\1310info\admin\agenda_process.php on line 42 and exactly 1 expected in C:\xampp\htdocs\1310info\classes\Agenda.php:5
+Stack trace:
+#0 C:\xampp\htdocs\1310info\admin\agenda_process.php(42): Agenda->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\1310info\classes\Agenda.php on line 5
+[21-Apr-2026 02:59:00 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Agenda::__construct(), 0 passed in C:\xampp\htdocs\1310info\admin\agenda_process.php on line 42 and exactly 1 expected in C:\xampp\htdocs\1310info\classes\Agenda.php:5
+Stack trace:
+#0 C:\xampp\htdocs\1310info\admin\agenda_process.php(42): Agenda->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\1310info\classes\Agenda.php on line 5
+[21-Apr-2026 02:59:19 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Agenda::__construct(), 0 passed in C:\xampp\htdocs\1310info\admin\agenda_process.php on line 42 and exactly 1 expected in C:\xampp\htdocs\1310info\classes\Agenda.php:5
+Stack trace:
+#0 C:\xampp\htdocs\1310info\admin\agenda_process.php(42): Agenda->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\1310info\classes\Agenda.php on line 5
+[21-Apr-2026 02:59:27 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Agenda::__construct(), 0 passed in C:\xampp\htdocs\1310info\admin\agenda_process.php on line 42 and exactly 1 expected in C:\xampp\htdocs\1310info\classes\Agenda.php:5
+Stack trace:
+#0 C:\xampp\htdocs\1310info\admin\agenda_process.php(42): Agenda->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\1310info\classes\Agenda.php on line 5
+[21-Apr-2026 03:19:00 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Agenda::__construct(), 0 passed in C:\xampp\htdocs\1310info\admin\agenda_process.php on line 42 and exactly 1 expected in C:\xampp\htdocs\1310info\classes\Agenda.php:6
+Stack trace:
+#0 C:\xampp\htdocs\1310info\admin\agenda_process.php(42): Agenda->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\1310info\classes\Agenda.php on line 6
+[21-Apr-2026 04:36:52 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Agenda::__construct(), 0 passed in C:\xampp\htdocs\1310info\admin\agenda_process.php on line 42 and exactly 1 expected in C:\xampp\htdocs\1310info\classes\Agenda.php:6
+Stack trace:
+#0 C:\xampp\htdocs\1310info\admin\agenda_process.php(42): Agenda->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\1310info\classes\Agenda.php on line 6
