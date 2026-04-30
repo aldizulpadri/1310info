@@ -39,8 +39,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
     } elseif (isset($_POST['update_id']) && !empty($_POST['update_id'])) {
         // Update data
-        $data = [
-            'timestamp' => $_POST['timestamp'],
+        $data = [           
             'email_address' => $_POST['email_address'] ?? '',
             'nama' => $_POST['nama'],
             'alamat' => $_POST['alamat'] ?? '',
@@ -57,8 +56,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
     } elseif (isset($_POST['save'])) {
         // Tambah data baru
-        $data = [
-            'timestamp' => $_POST['timestamp'],
+        $data = [          
             'email_address' => $_POST['email_address'] ?? '',
             'nama' => $_POST['nama'],
             'alamat' => $_POST['alamat'] ?? '',
@@ -104,9 +102,7 @@ $stats = $bukuTamu->getStatsByMonth();
             <i class="fas fa-book-open text-blue-600 mr-2"></i>
             Buku Tamu
         </h1>
-        <button onclick="showAddForm()" class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition">
-            <i class="fas fa-plus mr-2"></i>Tambah Tamu
-        </button>
+
     </div>
 
     <div id="alert-message"></div>
@@ -150,12 +146,7 @@ $stats = $bukuTamu->getStatsByMonth();
                 <?php endif; ?>
                 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1">Tanggal Kunjungan *</label>
-                        <input type="datetime-local" name="timestamp" 
-                               value="<?php echo $editingData ? date('Y-m-d\TH:i', strtotime($editingData['timestamp'])) : date('Y-m-d\TH:i'); ?>"
-                               class="w-full px-3 py-2 border border-gray-300 rounded-lg" required>
-                    </div>
+
                     <div>
                         <label class="block text-sm font-medium text-gray-700 mb-1">Nama Lengkap *</label>
                         <input type="text" name="nama" value="<?php echo $editingData ? htmlspecialchars($editingData['nama']) : ''; ?>"
@@ -239,7 +230,7 @@ $stats = $bukuTamu->getStatsByMonth();
                         <th class="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase">No. Telp</th>
                         <th class="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase">Instansi</th>
                         <th class="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase">Tujuan</th>
-                        <th class="px-4 py-3 text-center text-xs font-medium text-gray-500 uppercase">Aksi</th>
+                        <!-- <th class="px-4 py-3 text-center text-xs font-medium text-gray-500 uppercase">Aksi</th> -->
                     </tr>
                 </thead>
                 <tbody id="table-body" class="bg-white divide-y divide-gray-200">

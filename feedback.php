@@ -135,7 +135,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_feedback'])) {
                 <p class="font-semibold text-lg"><?php echo htmlspecialchars($success); ?></p>
             </div>
             <div class="text-center mt-6">
-                <a href="<?php echo htmlspecialchars($baseUrl); ?>/index.php" class="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+                <a href="<?php echo htmlspecialchars($baseUrl); ?>/home.php" class="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
                     <i class="fas fa-home"></i>
                     Kembali ke Beranda
                 </a>
@@ -228,7 +228,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_feedback'])) {
                 <h2 class="text-2xl font-bold text-gray-800">Link Tidak Valid</h2>
                 <p class="text-gray-500 mt-2">Silakan gunakan link yang telah dikirimkan via WhatsApp</p>
                 <div class="mt-6">
-                    <a href="<?php echo htmlspecialchars($baseUrl); ?>" class="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+                    <a href="<?php echo htmlspecialchars($baseUrl); ?>/home.php" class="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
                         <i class="fas fa-home"></i>
                         Kembali ke Beranda
                     </a>
@@ -243,7 +243,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit_feedback'])) {
                 <h2 class="text-2xl font-bold text-gray-800">Kode Tidak Ditemukan</h2>
                 <p class="text-gray-500 mt-2">Kode yang Anda gunakan tidak valid atau sudah kadaluarsa.</p>
                 <div class="mt-6">
-                    <a href="<?php echo htmlspecialchars($baseUrl); ?>" class="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+                    <a href="<?php echo htmlspecialchars($baseUrl); ?>/home.php" class="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
                         <i class="fas fa-home"></i>
                         Kembali ke Beranda
                     </a>

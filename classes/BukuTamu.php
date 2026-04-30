@@ -22,14 +22,35 @@ class BukuTamu extends BaseModel {
         return $result->fetch_assoc();
     }
     
-    // Tambah data
-    public function create($data) {
+    // Cek apakah tamu sudah pernah berkunjung (berdasarkan nama + nomor telepon)
+    public function checkExistingVisitor($name, $phone) {
+        if (!empty($name) && !empty($phone)) {
+            $stmt = $this->db->prepare("SELECT * FROM {$this->table} WHERE nama = ? AND nomor_telp = ? ORDER BY created_at DESC LIMIT 1");
+            $stmt->bind_param("ss", $name, $phone);
+            $stmt->execute();
+            $result = $stmt->get_result();
+            return $result->fetch_assoc();
+        }
+        return null;
+    }
+    
+    // Hitung jumlah kunjungan tamu
+    public function getVisitCount($name, $phone) {
+        $stmt = $this->db->prepare("SELECT COUNT(*) as total FROM {$this->table} WHERE nama = ? AND nomor_telp = ?");
+        $stmt->bind_param("ss", $name, $phone);
+        $stmt->execute();
+        $result = $stmt->get_result();
+        $row = $result->fetch_assoc();
+        return $row['total'] ?? 0;
+    }
+    
+   
+    public function createFull($data) {
         $stmt = $this->db->prepare("
-            INSERT INTO {$this->table} (timestamp, email_address, nama, alamat, pekerjaan, asal_instansi, tujuan_kunjungan, nomor_telp, created_at) 
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, NOW())
+            INSERT INTO {$this->table} (email_address, nama, alamat, pekerjaan, asal_instansi, tujuan_kunjungan, nomor_telp, created_at) 
+            VALUES (?, ?, ?, ?, ?, ?, ?, NOW())
         ");
         return $stmt->execute([
-            $data['timestamp'],
             $data['email_address'],
             $data['nama'],
             $data['alamat'],
@@ -40,23 +61,20 @@ class BukuTamu extends BaseModel {
         ]);
     }
     
-    // Update data
-    public function update($id, $data) {
+  
+    public function addReturnVisit($data) {
         $stmt = $this->db->prepare("
-            UPDATE {$this->table} 
-            SET timestamp = ?, email_address = ?, nama = ?, alamat = ?, pekerjaan = ?, asal_instansi = ?, tujuan_kunjungan = ?, nomor_telp = ?
-            WHERE id = ?
+            INSERT INTO {$this->table} (email_address, nama, alamat, pekerjaan, asal_instansi, tujuan_kunjungan, nomor_telp, created_at) 
+            VALUES (?, ?, ?, ?, ?, ?, ?, NOW())
         ");
         return $stmt->execute([
-            $data['timestamp'],
             $data['email_address'],
             $data['nama'],
             $data['alamat'],
             $data['pekerjaan'],
             $data['asal_instansi'],
             $data['tujuan_kunjungan'],
-            $data['nomor_telp'],
-            $id
+            $data['nomor_telp']
         ]);
     }
     
